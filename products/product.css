@@ -1,0 +1,109 @@
+ /* General Styles */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: white;
+            background: url('https://www.publicdomainpictures.net/pictures/320000/velka/starry-sky-background.jpg') no-repeat center center fixed;
+            background-size: cover;
+            overflow-x: hidden;
+        }
+        h1, h2, p {
+            text-align: center;
+            margin: 20px 0;
+        }
+        a {
+            color: #00bfff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.7);
+            color: #00bfff;
+        }
+
+        /* Content Section */
+        .content {
+            padding: 50px 20px;
+            background: rgba(0, 0, 0, 0.8);
+        }
+        .content h2 {
+            color: #00bfff;
+        }
+        .content p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+        }
+
+        /* Back to Home Button */
+        .back-home {
+            display: inline-block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            background: #00bfff;
+            color: black;
+            border-radius: 5px;
+            text-align: center;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            
+        }
+        .back-home:hover {
+            background: #0080ff;
+            color: white;
+            text-decoration: none;
+        }
+
+        /* Theater Mode Video */
+        .video-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 50px 0;
+        }
+        video {
+            width: 80%;
+            height: auto;
+            border: 5px solid #00bfff;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 191, 255, 0.8);
+        }
+        .video-description {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 1.2rem;
+            color: #00bfff;
+        }
+        .current-product-display
+        {
+            color: #00bfff;
+            text-align: center;
+            margin-top: 20px;
+            font-size: 1.2rem;
+        }
+        .products-display
+        {
+            color: #00bfff;
+            text-align: center;
+            margin-top: 20px;
+            font-size: 1.2rem;
+        }
+        .video-product
+        {
+            color: #00bfff;
+            text-align: center;
+            margin-top: 20px;
+            font-size: 1.2rem;
+        }
+        .video-description-part
+        {
+            color: #00bfff;
+        }

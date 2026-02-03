@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, initial-scale=1.0">
+    <title>Gear4eads</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+ <a href="about/about.html">about<span></span></a>
+ <a href="contact/contact.html">contact<span></span></a>
+ <a href="products/product.html">products<span></span></a>
+</nav>
+
+    <!--This is the intro --> 
+    <h1 class="counter">0</h1>
+    <div class="slide-fade-left">
+        <div class="overlay">
+            <div class="bar"><h1 class="stuff">G</h1></div>
+            <div class="bar"><h1 class="stuff">E</h1></div>
+            <div class="bar"><h1 class="stuff">A</h1></div>
+            <div class="bar"><h1 class="stuff">R</h1></div>
+            <div class="bar"><h1 class="stuff">4</h1></div>
+            <div class="bar"><h1 class="stuff">E</h1></div>
+            <div class="bar"><h1 class="stuff">A</h1></div>
+            <div class="bar"><h1 class="stuff">D</h1></div>
+            <div class="bar"><h1 class="stuff">S</h1></div>
+        </div>
+    </div>
+     <!--This is the navbar -->
+        <div class="header">
+            <div class="h1">G</div>
+            <div class="h1">e</div>
+            <div class="h1">a</div>
+            <div class="h1">r</div>
+            <div class="h1">4</div>
+            <div class="h1">e</div>
+            <div class="h1">a</div>
+            <div class="h1">d</div>
+            <div class="h1">s</div>
+        </div>
+    </div>
+
+    <div class="pic">
+        <div class="hero">
+            <img src="Gear4eads logo.png" height="200px" class="moving-pic" alt="Gear4eads Logo">
+        </div>
+    </div>
+
+    <h2 class="lebron">One gear at a time.</h2>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+ 
+    <script>
+        function startLoader() {
+            let counterElement = document.querySelector(".counter");
+            let currentValue = 0;
+
+            function updateCounter() {
+                if (currentValue >= 100) {
+                    currentValue = 100;
+                    counterElement.textContent = currentValue;
+                    return;
+                }
+
+                currentValue += Math.floor(Math.random() * 10) + 1;
+
+                counterElement.textContent = currentValue;
+
+                let delay = Math.floor(Math.random() * 200) + 50;
+                setTimeout(updateCounter, delay);
+            }
+
+            updateCounter();
+        }
+
+        startLoader();
+
+        gsap.to(".counter", 0.25, {
+            delay: 3.5,
+            opacity: 0,
+        });
+
+        gsap.to(".bar", 1.5, {
+            delay: 3.5,
+            height: 0,
+            stagger: {
+                amount: 0.5,
+            },
+            ease: "power4.inOut",
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

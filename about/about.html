@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.html">
+    <link rel="stylesheet" href="about.css">
+    <link rel="icon" type="image/x-icon" href="./Gear4eads logo.png">
+</head>
+<body>
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>About Gear4eads</h1>
+    </div>
+
+    <!-- Content Section -->
+    <div class="content">
+        <h2 class="fade-in">Who We Are and Want</h2>
+        <p class="fade-in">
+            We are a group of passionate individuals who came together to create a small business project. 
+            Our mission is to help make a automatic and reusable plant source in space. We believe with this people can thrive in space with a easy and smooth food source!
+        </p>
+        <p class="fade-in">
+            Gear4eads is dedicated to innovation, teamwork, and creating solutions for a better future. 
+            Join us on this exciting journey as we explore the possibilities of space and beyond.
+        </p>
+        <a href="../index.html" class="back-home fade-in">Go Back to Home</a>
+    </div>
+    <a href="../index.html" class="back-home fade-in">Go Back to Home</a>
+    <script>
+        // Scroll Animation for Fade-In Effect
+        const fadeInElements = document.querySelectorAll('.fade-in');
+
+        window.addEventListener('scroll', () => {
+            fadeInElements.forEach(element => {
+                const rect = element.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 100) {
+                    element.classList.add('visible');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
